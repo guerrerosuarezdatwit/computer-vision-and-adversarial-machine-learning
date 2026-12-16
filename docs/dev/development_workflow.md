@@ -20,8 +20,8 @@ is ignored. See the existing [privacy and size review](RELEASE_REVIEW.md).
 
 ## Environment discipline
 
-Use [setup_macos.md](setup_macos.md) on the M1 Pro and
-[setup_windows.md](setup_windows.md) on the RTX 4060 computer. Recreate native
+Use [setup_macos.md](../setup_macos.md) on the M1 Pro and
+[setup_windows.md](../setup_windows.md) on the RTX 4060 computer. Recreate native
 environments; never sync them through Git, cloud folders, ZIP copies or a drive.
 Use explicit interpreter paths to avoid installing into the wrong environment.
 Do not import the optional device helper into historical notebooks as an automatic

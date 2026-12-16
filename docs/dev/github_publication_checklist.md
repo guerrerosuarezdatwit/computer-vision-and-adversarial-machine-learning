@@ -109,7 +109,7 @@ git remote -v
 git check-attr text eol -- results/canonical_reconstruction/v1/metrics.csv
 ```
 
-- [ ] Follow [setup_windows.md](setup_windows.md); recreate both environments
+- [ ] Follow [setup_windows.md](../setup_windows.md); recreate both environments
   locally, never copy the Mac ones.
 - [ ] Verify `nvidia-smi`, the CUDA torch build, explicit-device tensor smoke
   check and `pip check` before a GPU experiment. These remain untested here.

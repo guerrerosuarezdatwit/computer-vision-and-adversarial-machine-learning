@@ -83,4 +83,4 @@ camera coverage, fresh-environment reproduction and controlled evaluation. VGGT,
 
 References: [canonical schema](../results/canonical_reconstruction/v1/README.md),
 [Rerun evidence](../results/rerun_reconstruction/v1/validation.json),
-[environments](ENVIRONMENTS.md), and [release review](RELEASE_REVIEW.md).
+[environments](ENVIRONMENTS.md), and [release review](dev/RELEASE_REVIEW.md).

@@ -153,4 +153,4 @@ photos; generating v2 does not retarget those tests automatically. Full historic
 test discovery includes a known checksum failure; do not report it as a green
 portable suite. Canonical regeneration remains tied to the historical `.venv`
 and ignored frozen notebook backup. See [dependency strategy](dependency_strategy.md)
-and [development workflow](development_workflow.md).
+and [development workflow](dev/development_workflow.md).

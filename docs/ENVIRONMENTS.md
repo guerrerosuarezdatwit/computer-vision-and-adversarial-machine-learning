@@ -6,7 +6,7 @@ No packages were installed or upgraded in milestone 3.
 
 The **2026-11-07 cross-platform follow-up** adds [macOS](setup_macos.md) and
 [Windows](setup_windows.md) recipes, [dependency strategy](dependency_strategy.md),
-and a [private Git workflow](development_workflow.md). The observed records below
+and a [private Git workflow](dev/development_workflow.md). The observed records below
 remain the historical Mac evidence; do not reuse the entire Mac environment on
 Windows. New notebook development proposes a separate Python 3.12 candidate and
 a platform-specific torch install. Those fresh setups remain untested.
