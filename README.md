@@ -136,7 +136,8 @@ notebooks/  the 13-part curriculum
 Models download automatically on first run. The Labrador photo used in 01–05 is
 ["YellowLabradorLooking new.jpg"](https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg)
 by Elf (Wikimedia Commons, CC BY-SA 3.0) and is downloaded on first run.
-Notebooks 06–08 and 11 expect a street scene at `assets/street.webp`.
+Notebooks 06–08 and 11 expect a street scene at `assets/street.webp`. Street scene
+used for educational purposes; original source unknown. Will be replaced on request.
 
 ## Limitations
 
