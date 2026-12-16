@@ -133,7 +133,10 @@ notebooks/  the 13-part curriculum
 | 12 | [Epipolar geometry](notebooks/12_epipolar_geometry.ipynb) | Fundamental/Essential matrices, pose recovery, two-view triangulation |
 | 13 | [Multi-view reconstruction](notebooks/13_multiview_3d_reconstruction.ipynb) | The 4-camera sparse reconstruction featured above |
 
-Models download automatically on first run. Example images go in `assets/`.
+Models download automatically on first run. The Labrador photo used in 01–05 is
+["YellowLabradorLooking new.jpg"](https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg)
+by Elf (Wikimedia Commons, CC BY-SA 3.0) and is downloaded on first run.
+Notebooks 06–08 and 11 expect a street scene at `assets/street.webp`.
 
 ## Limitations
 
