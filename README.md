@@ -112,10 +112,28 @@ scripts/    entry points for exports and experiments
 tests/      geometry, export and Rerun readback tests
 results/    versioned reference artifacts (canonical reconstruction, diagnostics)
 docs/       experiment reports, setup guides, figures, case study
+notebooks/  the 13-part curriculum
 ```
 
-The 13 curriculum notebooks (FGSM → multi-view reconstruction) are still being
-cleaned up for publication and will be added to `notebooks/`.
+## Notebooks
+
+| # | Notebook | What it covers |
+| --- | --- | --- |
+| 01 | [FGSM](notebooks/01_fgsm_attack.ipynb) | One-step gradient-sign attack on ResNet-18, ε sweep |
+| 02 | [PGD](notebooks/02_pgd_attack.ipynb) | Iterative untargeted and targeted attacks, effect of 8-bit quantization |
+| 03 | [Transferability](notebooks/03_transferability.ipynb) | ResNet-18 → MobileNetV3 and ViT-B/16, white-box PGD on the ViT |
+| 04 | [Adversarial patch + EOT](notebooks/04_adversarial_patch_eot.ipynb) | Optimizing a patch that survives translation, scale and rotation |
+| 05 | [CLIP attack](notebooks/05_clip_vlm_attack.ipynb) | Pushing an image embedding toward a different text prompt |
+| 06 | [YOLO detection](notebooks/06_yolo_object_detection.ipynb) | Occlusion sensitivity and a localized "make the car disappear" attack |
+| 07 | [Segmentation](notebooks/07_image_segmentation.ipynb) | Semantic, instance (Mask R-CNN) and promptable (SAM) segmentation |
+| 08 | [Depth](notebooks/08_depth_estimation.ipynb) | Relative monocular depth with per-object analysis |
+| 09 | [Camera geometry](notebooks/09_computer_vision_geometry.ipynb) | Pinhole model, projection, stereo and disparity |
+| 10 | [Point clouds](notebooks/10_3d_point_clouds.ipynb) | Reconstructing known synthetic geometry |
+| 11 | [Feature matching](notebooks/11_feature_matching.ipynb) | SIFT, ratio test, homography verification |
+| 12 | [Epipolar geometry](notebooks/12_epipolar_geometry.ipynb) | Fundamental/Essential matrices, pose recovery, two-view triangulation |
+| 13 | [Multi-view reconstruction](notebooks/13_multiview_3d_reconstruction.ipynb) | The 4-camera sparse reconstruction featured above |
+
+Models download automatically on first run. Example images go in `assets/`.
 
 ## Limitations
 
